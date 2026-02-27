@@ -1,0 +1,94 @@
+body {
+    background: linear-gradient(135deg, #e0f7fa 0%, #b3e5fc 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 50px;
+    margin: 0;
+}
+
+.todo-container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 90%;
+    max-width: 400px;
+}
+
+h1 {
+    color: #0288d1;
+    font-weight: 700;
+    margin-bottom: 25px;
+    font-size: 24px;
+    text-align: center;
+    margin-top: 0;
+}
+
+.input-wrapper {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+input#TaskInput {
+    flex: 1;
+    border: 2px solid #e1f5fe;
+    border-radius: 8px 0 0 8px;
+    padding: 12px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input#TaskInput:focus {
+    border-color: #4fc3f7;
+}
+
+button#AddBtn {
+    background-color: #4fc3f7;
+    color: white;
+    border: none;
+    padding: 0 20px;
+    border-radius: 0 8px 8px 0;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+button#AddBtn:hover {
+    background-color: #0288d1;
+}
+
+ul#TaskList {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #f1faff;
+    margin-bottom: 10px;
+    padding: 12px 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s;
+    border-left: 4px solid #4fc3f7;
+    color: #333;
+}
+
+li:hover {
+    background: #e1f5fe;
+    transform: translateX(5px);
+}
+
+li::after {
+    content: '✕';
+    color: #b3e5fc;
+    font-size: 12px;
+}
+
+li:hover::after {
+    color: #0288d1;
+}
